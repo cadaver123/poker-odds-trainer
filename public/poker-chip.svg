@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Outer chip body -->
+  <circle cx="32" cy="32" r="30" fill="#059669" />
+
+  <!-- 8 classic poker chip edge stripes -->
+  <g stroke="#f8fafc" stroke-width="6.5" stroke-linecap="butt">
+    <line x1="32" y1="2" x2="32" y2="11" />
+    <line x1="32" y1="53" x2="32" y2="62" />
+    <line x1="2" y1="32" x2="11" y2="32" />
+    <line x1="53" y1="32" x2="62" y2="32" />
+    <line x1="10.8" y1="10.8" x2="17.2" y2="17.2" />
+    <line x1="46.8" y1="46.8" x2="53.2" y2="53.2" />
+    <line x1="53.2" y1="10.8" x2="46.8" y2="17.2" />
+    <line x1="17.2" y1="46.8" x2="10.8" y2="53.2" />
+  </g>
+
+  <!-- Crisp outer border to clip stripes cleanly -->
+  <circle cx="32" cy="32" r="29" fill="none" stroke="#064e3b" stroke-width="2" />
+
+  <!-- Inner dark ring and center inlay -->
+  <circle cx="32" cy="32" r="20" fill="#0b0f14" stroke="#f59e0b" stroke-width="2.5" />
+
+  <!-- Center spade -->
+  <path
+    d="M32 19 C32 19 22 27.5 22 33.5 C22 37.2 24.8 39.5 28 39.5 C29.7 39.5 31 38.7 31.6 37.6 C31.4 40 30.3 42.2 28.5 43.5 L35.5 43.5 C33.7 42.2 32.6 40 32.4 37.6 C33 38.7 34.3 39.5 36 39.5 C39.2 39.5 42 37.2 42 33.5 C42 27.5 32 19 32 19 Z"
+    fill="#f8fafc"
+  />
+</svg>
